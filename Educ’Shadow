@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Educ'Shadow - Comportementaliste & Éducateur Canin</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background-color: #f5f1e8;
+    color: #1f3d2b;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.section {
+    padding: 60px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.button {
+    display: inline-block;
+    background-color: #1f3d2b;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #1f3d2b;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>EDUC'SHADOW</h1>
+    <p>Assistante vétérinaire • Comportementaliste • Éducateur canin • Pension canine</p>
+    <a href="#contact" class="button">Prendre rendez-vous</a>
+</header>
+
+<section class="section">
+    <h2>Mes Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Éducation Canine</h3>
+            <p>Cours personnalisés pour chiots et chiens adultes.</p>
+        </div>
+        <div class="card">
+            <h3>Bilan Comportemental</h3>
+            <p>Analyse complète et plan d'accompagnement adapté.</p>
+        </div>
+        <div class="card">
+            <h3>Visite au Cabinet</h3>
+            <p>Consultation professionnelle sur rendez-vous.</p>
+        </div>
+        <div class="card">
+            <h3>Pension Familiale</h3>
+            <p>Accueil à domicile dans un cadre sécurisant et bienveillant.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact</h2>
+    <p>Téléphone : 0483/99.69.39</p>
+    <p>Email : sarah-comportementaliste-asv@outlook.be</p>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Votre nom" required>
+        <input type="email" placeholder="Votre email" required>
+        <textarea rows="5" placeholder="Votre message" required></textarea>
+        <button type="submit" class="button">Envoyer</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Educ'Shadow - Tous droits réservés
+</footer>
+
+</body>
+</html>
